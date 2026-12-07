@@ -29,3 +29,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Version
 ### Known gaps
 - Figure spec (dpi, vector/raster, sub-figures, colour-blind palettes).
 - Citation style (IEEE vs GB/T 7714, `et al.` rules, range formatting).
+- Fusion-metric selection guide (which of `Q^{AB/F}`, SCD, VIF, SSIM, MI, EN, SD, SF actually discriminate, and which have saturated).

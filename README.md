@@ -45,19 +45,6 @@ It is opinionated on purpose. A standard you can argue with is useless.
 
 ---
 
-## The four locked defaults
-
-The rules people argue about most. Decided once, at the top of `SKILL.md`. That table is the single source of truth — change it there, not in your head.
-
-| Topic | Decision |
-|---|---|
-| **Colon** | Not used in body text. Sole exception: introducing a formula (`as follows:`). Contribution lists keep theirs |
-| **Em dash** | Banned in body text (`---` / `——`). Insert an explanation with parentheses, commas, or a new sentence. Ranges use en dash (`3–6`); compounds use hyphen (`single-modality`) |
-| **Table header weight** | Best = **bold**, second best = *underline* |
-| **Numbers, formulas, citations, references** | Never touched — not one character |
-
----
-
 ## Two modes
 
 The spec runs in two modes, with the same rulebook but different sequences.
@@ -190,18 +177,6 @@ paper-writing-spec/
 | Fixed symbols for *your* paper | `references/typesetting.md` §1.3 (it is a template) |
 
 The `references/` split exists so you can swap one layer and leave the others alone.
-
----
-
-## Roadmap
-
-Deliberately left empty rather than filled with guesses:
-
-- **Figure spec** — dpi, vector vs raster, sub-figure numbering `(a)(b)`, colour-blind-safe palettes
-- **Citation style** — IEEE vs GB/T 7714, `et al.` rules, `[1]–[3]` range formatting
-- **Fusion-metric selection guide** — which of `Q^{AB/F}`, SCD, VIF, SSIM, MI, EN, SD, SF actually discriminate, and which saturate
-
-Pull requests welcome.
 
 ---
 
